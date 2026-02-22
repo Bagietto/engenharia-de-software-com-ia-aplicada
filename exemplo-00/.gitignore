@@ -1,0 +1,14 @@
+# Dependências do Node.js (Muito pesadas e instaladas via npm install)
+node_modules/
+
+# Arquivos de log do NPM
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Arquivos de configuração do sistema
+.DS_Store
+Thumbs.db
+
+# Travas de pacotes (opcional, mas comum ignorar se quiser que outros instalem do zero)
+# package-lock.json
